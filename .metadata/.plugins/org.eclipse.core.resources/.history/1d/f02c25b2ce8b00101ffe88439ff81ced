@@ -1,0 +1,5 @@
+package com.example.flashcard.model;
+
+public class Flashcard {
+
+}

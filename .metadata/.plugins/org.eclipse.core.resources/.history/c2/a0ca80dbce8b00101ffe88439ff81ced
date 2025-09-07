@@ -1,0 +1,5 @@
+package com.example.flashcard.util;
+
+public class SubjectClassifier {
+
+}
